@@ -43,7 +43,7 @@
     "fortune": "^5.5.17",
     "graphql-genie": "^0.4.23",
     "graphql-tools": "^4.0.5",
-    "jest": "^24.9.0",
+    "jest": "^30.2.0",
     "lodash": "^4.17.15",
     "rollup": "^1.22.0",
     "rollup-plugin-commonjs": "^9.2.1",
