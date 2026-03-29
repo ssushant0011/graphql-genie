@@ -17,7 +17,7 @@
     "tslint": "^5.20.0",
     "tslint-genie-rules": "^1.2.0",
     "typescript": "^3.6.3",
-    "webpack": "^4.41.0",
+    "webpack": "^5.105.4",
     "webpack-cli": "^3.3.9",
     "webpack-node-externals": "^1.7.2"
   },
