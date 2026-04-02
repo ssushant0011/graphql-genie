@@ -16,8 +16,8 @@
     "tslint": "^5.13.0",
     "tslint-genie-rules": "^1.3.0",
     "typescript": "^3.3.3333",
-    "webpack": "^4.29.5",
-    "webpack-cli": "^3.2.3"
+    "webpack": "^5.105.2",
+    "webpack-cli": "^6.0.1"
   },
   "dependencies": {
     "fortune": "^5.5.17",
@@ -28,6 +28,6 @@
     "graphql-subscriptions": "^1.0.0",
     "graphql-tools": "^4.0.4",
     "graphql-yoga": "^1.17.4",
-    "lodash": "^4.17.11"
+    "lodash": "^4.17.23"
   }
 }
